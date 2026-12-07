@@ -5,7 +5,7 @@
 
 Wanjiku runs a fresh-produce stall at Gikomba Market and has recorded 14 days of sales along with a snapshot of stock, reorder levels, costs and selling prices. This analysis uses core Python to assess how the stall is doing, compare the two weeks, identify when sales are strongest and flag products that need restocking.
 
-**How to run:** [Open in Colab](https://colab.research.google.com/github/[https://github.com/farhiyatulu]/plp-da-a1-gikomba-stall-analysis/blob/main/stall_analysis.ipynb), then run all cells from top to bottom.
+**How to run:** [Open in Colab](https://colab.research.google.com/github/farhiyatulu]/plp-da-a1-gikomba-stall-analysis/blob/main/stall_analysis.ipynb), then run all cells from top to bottom.
 
 ## Top three findings
 
